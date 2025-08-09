@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Create Contact with LDS" icon-name="standard:contact">
+        <lightning-layout>
+            <lightning-layout-item size="6" padding="around-small">
+                <lightning-card title="Create a New Contact">
+                    <lightning-input name="Name" label="Name" onchange={nameChangeHandler}></lightning-input>
+                    <lightning-input name="Email" label="Email" onchange={emailChangeHandler}></lightning-input>
+                    <lightning-input name="Phone" label="Phone" onchange={phoneChangeHandler}></lightning-input>
+                    <lightning-button variant="brand" label="Create Contact" onclick={createContact}></lightning-button>
+                </lightning-card>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

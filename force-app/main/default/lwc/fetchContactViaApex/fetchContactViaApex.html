@@ -1,0 +1,15 @@
+<template>
+    <lightning-card title="All Contacts" icon-name="standard:contact">
+        <template if:true={contacts}>
+            <template for:each={contacts.data} for:item="contact">
+                <li key={contact.Id}>
+                    <div class="slds-p-around_medium lgc-bg">
+                        <lightning-tile label={contact.LastName}>
+                            <p class="slds-truncate" title={contact.Phone}>{contact.Phone}</p>
+                        </lightning-tile>
+                    </div>
+                </li>
+            </template>
+        </template>
+    </lightning-card>
+</template>

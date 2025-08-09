@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Simple Intrest Calculator">
+        <lightning-layout multiple-rows="true">
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input label="Enter Principal" type="number" onchange={principalChangeHandler}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input label="Enter Rate" type="number" onchange={rateChangeHandler}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input label="Enter Time" type="number" onchange={timeChangeHandler}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-button variant="brand" icon-position="center" label="Calculate" onclick={calculateSIHandler}></lightning-button>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-formatted-text  value={currentOutput} class="slds-text-heading_medium"></lightning-formatted-text>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

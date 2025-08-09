@@ -1,0 +1,21 @@
+<template>
+    <lightning-card title="Contact Manager">
+        <lightning-layout>
+            <lightning-layout-item padding="around-small" size="6" flexibility="auto">
+                <lightning-card title="Create a new Contact">
+                    <lightning-input label="Name" name="name" onchange={handleNameChange}></lightning-input>
+                    <lightning-input label="Email" name="email" onchange={handleEmailChange}></lightning-input>
+                    <lightning-input label="Phone" name="phone" onchange={handlePhoneChange}></lightning-input>
+                    <lightning-button variant="brand" label="Create Contact" onclick={createContact}></lightning-button>
+                </lightning-card>
+            </lightning-layout-item>
+            <lightning-layout-item size="6" padding="around-small" flexibility="auto">
+                <Lightning-card title="View Contacts">
+                    <p><lightning-formatted-text value={retContactName}></lightning-formatted-text></p>
+                    <p><lightning-formatted-phone value={retContactPhone}></lightning-formatted-phone></p>
+                    <p><lightning-formatted-email value={retContactEmail}></lightning-formatted-email></p>
+                </Lightning-card>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>

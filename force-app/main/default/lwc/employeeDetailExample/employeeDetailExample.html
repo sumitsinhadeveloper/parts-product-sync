@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Employee Info">
+        <div class="slds-m-around_medium">
+            <p>Employee Name : {name}</p>
+            <p>Employee Age : {age}</p>
+            <p>Employee Salary : {salary}</p>
+
+            <lightning-input label="Enter Name" value={name} onchange={handleNameChange}></lightning-input>
+            <lightning-input label="Enter Age" value={age} onchange={handleAgeChange}></lightning-input>
+            <lightning-input label="Enter Salary" value={salary} onchange={handleSalaryChange}></lightning-input>
+            <lightning-button variant="brand" label="Save" onclick={handleSave}></lightning-button>
+        </div>
+    </lightning-card>
+</template>

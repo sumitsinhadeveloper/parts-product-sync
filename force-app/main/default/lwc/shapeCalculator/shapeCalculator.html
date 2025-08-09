@@ -1,0 +1,31 @@
+<template>
+    <lightning-card title="Shape Calculator" icon-name="custom:custom63">
+        <lightning-layout multiple-rows="true">
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input type="number" label="Enter side of Square" onchange={sideChangeHandler} value={side}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input type="number" label="Enter length of Rectangle" onchange={lengthChangeHandler} value={length}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input type="number" label="Enter breadth of Rectangle" onchange={breadthChangeHandler} value={breadth}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input type="number" label="Enter first diagonal of Rectangle" onchange={diagonal1ChangeHandler} value={diagonal1}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-input type="number" label="Enter second diagonal of Rectangle" onchange={diagonal2ChangeHandler} value={diagonal2}></lightning-input>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+               <lightning-button-group>
+                    <lightning-button label="Area Of Square" variant="brand" onclick={CalculateAreaSquare} icon-position="right"></lightning-button>
+                    <lightning-button label="Area Of Rectangle" variant="brand" onclick={CalculateAreaRect} icon-position="center"></lightning-button>
+                    <lightning-button label="Area Of Rhombus" variant="brand" onclick={CalculateAreaRhom} icon-position="left"></lightning-button>
+               </lightning-button-group>
+            </lightning-layout-item>
+            <lightning-layout-item size="12" padding="around-medium">
+                <lightning-formatted-text value={output} class="slds-text-heading_medium"></lightning-formatted-text>
+            </lightning-layout-item>
+        </lightning-layout>
+    </lightning-card>
+</template>
